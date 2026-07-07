@@ -1,10 +1,10 @@
-# Trainee-Management-System
-A software solution developed using VS code to manage, track, and organize trainee records, tasks, and progress. the system aims to simplify the workflow for both supervisors and trainees
-### Core Features
-* Trainee registration and profile management
-* Task assignment and progress tracking
-* Efficient data organization and retrieval
+# Trainee-Management-System (Prototype)
+A conceptual and interactive prototype developed using VS code to demonstrate a digital souution for managing, tracking, and organizing trainee records. this project serve as a proof of concept to visualize system workflows and design. 
+### Core Features (conceptual)
+* Trainee and employee registration visualization
+* Task assignment from employee to trainee with diffrent interfaces
+* simplified data presentation and navigation
 
 ### Technologies Used 
 * VS Code (Development Enviroment)
-* Microsoft SQL Server
+* Microsoft SQL Server (for databases)
